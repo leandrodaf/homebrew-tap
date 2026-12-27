@@ -1,9 +1,9 @@
 cask "3d-new-era-ai" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "3.13.2"
-  sha256 arm:   "ae692f2204a8929dd5479ffdb07f86a9a54111b9b54cfb24c8228fb264f8d83a",
-         intel: "766cbf895e98ddc10e9c89f7c63e9149ec22edca98676dc0f777aee016968e4e"
+  version "3.13.3"
+  sha256 arm:   "62e63b959a24263e7d54d3f13ef126a6df5a7fdf80bdc2a1c38745496a173450",
+         intel: "a5841c884f11a020319921b89c3c1300de2f248c03f44c03a04fe3c2d85e2873"
 
   url "https://github.com/3dneweraai/3d-new-era-ai/releases/download/v#{version}/newera-macos-#{arch}.zip"
   name "3D New Era AI"
